@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" xml:space="preserve">
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="1" fill="#1c1c20"/></pattern>
+<pattern id="d" x="48" y="44" width="17" height="17" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#3a0d0d" opacity=".35"/></pattern></defs>
+<rect width="900" height="260" rx="14" fill="#0d0d0f"/><rect width="900" height="260" rx="14" fill="url(#g)"/>
+<rect x="48" y="44" width="82" height="116" fill="url(#d)"/>
+<path d="M48 44h14v14h-14zM65 44h14v14h-14zM82 44h14v14h-14zM99 44h14v14h-14zM48 61h14v14h-14zM116 61h14v14h-14zM48 78h14v14h-14zM116 78h14v14h-14zM48 95h14v14h-14zM65 95h14v14h-14zM82 95h14v14h-14zM99 95h14v14h-14zM48 112h14v14h-14zM82 112h14v14h-14zM48 129h14v14h-14zM99 129h14v14h-14zM48 146h14v14h-14zM116 146h14v14h-14z" fill="#ff2d2d"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.03;1" dur="0.31s" fill="freeze"/></path>
+<rect x="150" y="44" width="82" height="116" fill="url(#d)"/>
+<path d="M150 44h14v14h-14zM167 44h14v14h-14zM184 44h14v14h-14zM201 44h14v14h-14zM218 44h14v14h-14zM184 61h14v14h-14zM184 78h14v14h-14zM184 95h14v14h-14zM184 112h14v14h-14zM184 129h14v14h-14zM150 146h14v14h-14zM167 146h14v14h-14zM184 146h14v14h-14zM201 146h14v14h-14zM218 146h14v14h-14z" fill="#ff2d2d"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.35;1" dur="0.46s" fill="freeze"/></path>
+<rect x="252" y="44" width="82" height="116" fill="url(#d)"/>
+<path d="M252 44h14v14h-14zM269 44h14v14h-14zM286 44h14v14h-14zM303 44h14v14h-14zM320 44h14v14h-14zM320 61h14v14h-14zM303 78h14v14h-14zM286 95h14v14h-14zM269 112h14v14h-14zM252 129h14v14h-14zM252 146h14v14h-14zM269 146h14v14h-14zM286 146h14v14h-14zM303 146h14v14h-14zM320 146h14v14h-14z" fill="#ff2d2d"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.51;1" dur="0.61s" fill="freeze"/></path>
+<rect x="354" y="44" width="82" height="116" fill="url(#d)"/>
+<path d="M354 44h14v14h-14zM422 44h14v14h-14zM354 61h14v14h-14zM405 61h14v14h-14zM354 78h14v14h-14zM388 78h14v14h-14zM354 95h14v14h-14zM371 95h14v14h-14zM354 112h14v14h-14zM388 112h14v14h-14zM354 129h14v14h-14zM405 129h14v14h-14zM354 146h14v14h-14zM422 146h14v14h-14z" fill="#ff2d2d"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.61;1" dur="0.76s" fill="freeze"/></path>
+<rect x="456" y="44" width="82" height="116" fill="url(#d)"/>
+<path d="M456 44h14v14h-14zM473 44h14v14h-14zM490 44h14v14h-14zM507 44h14v14h-14zM524 44h14v14h-14zM490 61h14v14h-14zM490 78h14v14h-14zM490 95h14v14h-14zM490 112h14v14h-14zM490 129h14v14h-14zM456 146h14v14h-14zM473 146h14v14h-14zM490 146h14v14h-14zM507 146h14v14h-14zM524 146h14v14h-14z" fill="#ff2d2d"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.67;1" dur="0.91s" fill="freeze"/></path>
+<rect x="558" y="146" width="14" height="14" fill="#ff2d2d"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<text x="48" y="203" font-family="'JetBrains Mono',Consolas,monospace" font-size="17" fill="#e8e8e8">Frontend developer who builds things that see, hear &amp; ship.</text>
+<text x="48" y="229" font-family="'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8a8a8a">Muhammad Rizki Akbar  ·  CS @ BINUS University  ·  Jakarta, Indonesia</text>
+<text x="852" y="58" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#ff2d2d">● online</text>
+<text x="852" y="78" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#5a5a5a">RIZKI.OS v1.0</text></svg>
